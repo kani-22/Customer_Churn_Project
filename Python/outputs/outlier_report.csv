@@ -1,0 +1,6 @@
+,count,pct,lower_bound,upper_bound
+Age,0.0,0.0,-11.5,104.5
+Tenure,355.0,5.46,-30.5,69.5
+MonthlyCharges,0.0,0.0,-14.93,141.86
+TotalCharges,405.0,6.23,-1992.54,4213.75
+CustomerSupportCalls,43.0,0.66,-2.0,6.0
